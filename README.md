@@ -40,5 +40,5 @@ I'm a first-year Computer Science student at MANIT Bhopal, interested in softwar
 ## Contribution Activity
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=nilakshbuilds&theme=tokyo-night&hide_border=true" width="100%">
+  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=nilakshbuilds&theme=tokyo-night&hide_border=true" width="100%">
 </p>
