@@ -37,4 +37,8 @@ I'm a first-year Computer Science student at MANIT Bhopal, interested in softwar
   <img src="https://github-readme-stats.vercel.app/api?username=nilakshbuilds&show_icons=true&theme=tokyonight" height="165">
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=nilakshbuilds&layout=compact&theme=tokyonight" height="165">
 </p>
+## Contribution Activity
 
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=nilakshbuilds&theme=tokyo-night&hide_border=true" width="100%">
+</p>
