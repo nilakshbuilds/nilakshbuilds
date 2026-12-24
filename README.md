@@ -22,5 +22,13 @@ I'm a first-year Computer Science student at MANIT Bhopal, interested in softwar
 
 - **LinkedIn:** [Connect with me](https://www.linkedin.com/in/nilaksh-jonwal-meena-95b452437)
 - **GitHub:** [@nilakshbuilds](https://github.com/nilakshbuilds)
+  ## Technologies & Tools
+   ![C](https://img.shields.io/badge/C-Learned-blue?logo=c)
+  ![C++](https://img.shields.io/badge/C%2B%2B-Learning-blue?logo=cplusplus)
+  ![JavaScript](https://img.shields.io/badge/JavaScript-Learning-yellow?logo=javascript)
+  ![HTML5](https://img.shields.io/badge/HTML5-Learning-orange?logo=html5)
+  ![CSS3](https://img.shields.io/badge/CSS3-Learning-blue?logo=css3)
+ 
   ---
 ⭐ Always learning, building, and improving.
+
