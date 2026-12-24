@@ -1,16 +1,26 @@
-## Hi there 👋
+# Hi, I'm Nilaksh 👋
+### First-Year Computer Science Student at MANIT Bhopal
+## About Me
 
-<!--
-**nilakshbuilds/nilakshbuilds** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a first-year Computer Science student at MANIT Bhopal, interested in software engineering and building useful applications. I'm currently strengthening my programming fundamentals and learning through hands-on projects.
+## Currently Learning
 
-Here are some ideas to get you started:
+- C++ — Programming fundamentals and problem-solving
+- JavaScript — Building interactive web applications
+- Data Structures & Algorithms — Developing logical thinking
+- Git & GitHub — Version control and project management
+  ## Projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **THE Chess Arena** — A chess game concept that combines traditional chess with a WWE-inspired arena experience. Currently in development.
+  ## Goals
+
+- Strengthen problem-solving and DSA skills.
+- Build practical projects and improve my development skills.
+- Explore AI, machine learning, and emerging technologies.
+- Prepare for future software engineering opportunities.
+  ## Connect With Me
+
+- **LinkedIn:** [Connect with me](https://www.linkedin.com/in/nilaksh-jonwal-meena-95b452437)
+- **GitHub:** [@nilakshbuilds](https://github.com/nilakshbuilds)
+  ---
+⭐ Always learning, building, and improving.
